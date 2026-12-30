@@ -17,23 +17,24 @@
     "shots": "uv run --quiet --with pyte python scripts/tui-shots/capture.py"
   },
   "dependencies": {
-    "@iconify-json/lucide": "^1.2.160",
+    "@iconify-json/lucide": "^1.2.168",
     "@nuxt/content": "3.17.0",
-    "@nuxt/fonts": "1.2.1",
-    "@nuxt/ui": "4.13.1",
-    "@nuxtjs/seo": "6.1.0",
+    "@nuxt/fonts": "1.2.2",
+    "@nuxt/ui": "4.13.3",
+    "@nuxtjs/seo": "6.2.1",
     "better-sqlite3": "^13.2.0",
-    "nuxt": "4.7.0",
+    "nuxt": "4.7.1",
     "tailwindcss": "4.3.5"
   },
   "pnpm": {
     "overrides": {
       "zod": "^4.6.6",
-      "minimatch@>=7 <11.0.10": "^11.0.10",
+      "minimatch@>=7 <11.0.25": "^11.0.25",
       "esbuild@>=0.27.3 <0.28.1": "^0.28.1",
-      "tar@<8.0.0": "^8.1.8",
+      "tar@<8.2.2": "^8.2.2",
       "cross-spawn@<7.1.1": "^7.1.1",
-      "ws@>=8 <8.23.0": "^8.23.0"
+      "ws@>=8 <8.23.0": "^8.23.0",
+      "node-forge@<1.5.0": "^1.5.0"
     }
   }
 }
